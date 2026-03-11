@@ -1,4 +1,4 @@
-# 🎵 Advance AI Instrument Sound Generator
+# 🎵 Advance AI Instrument Sound Generator  (**ongoing project**)
 
 An **AI-powered musical instrument sound generation** project using deep learning models to generate realistic instrument sounds and music.
 
@@ -30,14 +30,7 @@ This project uses generative AI models (diffusion models, GANs, or transformers)
 
 ---
 
-## 🚀 How to Run
-
-```bash
-pip install -r requirements.txt
-python generate_sound.py
-```
-
----
+on going project 
 
 ## 👤 Author
 
